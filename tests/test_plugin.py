@@ -7,7 +7,7 @@ from livekit.plugins import klassifier
 def test_plugin_registered():
     names = [p.package for p in Plugin.registered_plugins]
     assert "livekit.plugins.klassifier" in names
-    assert klassifier.__version__ == "0.1.0"
+    assert klassifier.__version__ == "0.1.1"
 
 
 def test_api_key_required():
